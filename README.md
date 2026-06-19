@@ -1,4 +1,7 @@
-<style>header { display: none !important; }</style>
+---
+layout: default
+title: My Custom Page
+---
 
 # Today's meeting
 
